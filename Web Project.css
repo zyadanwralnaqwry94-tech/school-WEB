@@ -1,0 +1,19 @@
+h1{
+        font-family: "Audiowide", sans-serif;
+}
+h2 {
+    font-family: "Audiowide", sans-serif;
+}
+P{
+    font-family: "Audiowide", sans-serif;
+    font-size: 30px;
+}
+#End {
+    text-align: end;
+}
+body{
+    background : linear-gradient( to left,#00ffff , #ff02ff)
+}
+img {display: block;
+  margin: auto;
+}
